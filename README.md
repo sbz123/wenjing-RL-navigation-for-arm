@@ -1,2 +1,2 @@
-# wenjing-RL-navigation-for-arm
+# WenjingChen-RL-Navigation-for-AMR
 End-to-End Navigation for an AMR with Reinforcement Learning
